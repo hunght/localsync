@@ -1,0 +1,72 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    /* BabyEase brand colors - Light mode */
+    --background: 240 20% 98%; /* #F5F7FA */
+    --foreground: 210 11% 7%; /* #11181C */
+    --card: 0 0% 100%; /* white */
+    --card-foreground: 210 11% 7%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 210 11% 7%;
+    --primary: 230 100% 68%; /* #5B7FFF - BabyEase brand primary */
+    --primary-foreground: 0 0% 100%;
+    --secondary: 35 100% 64%; /* #FFB347 - BabyEase warm accent */
+    --secondary-foreground: 210 11% 7%;
+    --muted: 250 60% 88%; /* #C7B9FF - Lavender */
+    --muted-foreground: 210 7% 26%;
+    --accent: 340 100% 77%; /* #FF8AB8 - BabyEase playful pink */
+    --accent-foreground: 0 0% 100%;
+    --destructive: 12 100% 67%; /* #FF7A59 - BabyEase warning */
+    --destructive-foreground: 0 0% 100%;
+    --border: 240 10% 90%;
+    --input: 240 10% 90%;
+    --ring: 230 100% 68%; /* #5B7FFF - Primary */
+    --radius: 0.75rem; /* 12px for cards */
+    /* BabyEase brand-specific colors */
+    --mint: 165 65% 69%; /* #7FE3CC */
+    --info: 198 52% 53%; /* #4BA3C3 */
+    --lavender: 250 100% 86%; /* #C7B9FF */
+    /* Chart colors - BabyEase brand palette */
+    --chart-1: 230 100% 68%; /* Primary #5B7FFF */
+    --chart-2: 35 100% 64%; /* Secondary #FFB347 */
+    --chart-3: 340 100% 77%; /* Accent Pink #FF8AB8 */
+    --chart-4: 165 65% 69%; /* Mint #7FE3CC */
+    --chart-5: 12 100% 67%; /* Warning #FF7A59 */
+  }
+
+  .dark:root {
+    /* BabyEase brand colors - Dark mode */
+    --background: 210 11% 7%; /* #11181C */
+    --foreground: 210 17% 93%; /* #ECEDEE */
+    --card: 210 10% 10%;
+    --card-foreground: 210 17% 93%;
+    --popover: 210 10% 10%;
+    --popover-foreground: 210 17% 93%;
+    --primary: 230 100% 72%; /* #6B9FFF - BabyEase primary (lighter for dark) */
+    --primary-foreground: 210 11% 7%;
+    --secondary: 35 100% 70%; /* #FFB86D - BabyEase secondary (lighter for dark) */
+    --secondary-foreground: 210 11% 7%;
+    --muted: 210 10% 15%;
+    --muted-foreground: 210 10% 65%;
+    --accent: 340 100% 77%; /* #FF8AB8 - BabyEase accent */
+    --accent-foreground: 0 0% 100%;
+    --destructive: 12 100% 72%; /* #FF9B7A - Warning (lighter for dark) */
+    --destructive-foreground: 0 0% 100%;
+    --border: 210 10% 20%;
+    --input: 210 10% 20%;
+    --ring: 230 100% 72%; /* #6B9FFF - Primary */
+    /* BabyEase brand-specific colors - Dark mode */
+    --mint: 165 60% 75%; /* #7FD4C1 */
+    --info: 198 50% 65%; /* #6BA8D1 */
+    --lavender: 250 100% 90%; /* #D4C9FF */
+    /* Chart colors - BabyEase brand palette (lighter for dark mode) */
+    --chart-1: 230 100% 72%; /* Primary #6B9FFF */
+    --chart-2: 35 100% 70%; /* Secondary #FFB86D */
+    --chart-3: 340 100% 77%; /* Accent Pink #FF8AB8 */
+    --chart-4: 165 60% 75%; /* Mint #7FD4C1 */
+    --chart-5: 12 100% 72%; /* Warning #FF9B7A */
+  }
+}
